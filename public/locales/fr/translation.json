@@ -1,0 +1,22 @@
+{
+  "welcome": "Bienvenue sur le gestionnaire de livres!",
+  "buttons": {
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "addBook": "Ajouter un livre"
+  },
+  "fields": {
+    "title": "Titre",
+    "author": "Auteur"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire",
+    "minLength": "Doit contenir au moins {{count}} caractères",
+  "maxLength": "Ne peut pas dépasser {{count}} caractères",
+  "invalidEmail": "Veuillez entrer une adresse e-mail valide",
+  "unexpected": "Oups ! Une erreur est survenue."
+    }
+  }
+

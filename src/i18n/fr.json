@@ -1,0 +1,17 @@
+{
+  "welcome": "Bienvenue sur le gestionnaire de livres!",
+  "buttons": {
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "addBook": "Ajouter un livre"
+  },
+  "fields": {
+    "title": "Titre",
+    "author": "Auteur"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "welcome": "Welcome to Book Manager!",
+  "buttons": {
+    "login": "Login",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "addBook": "Add Book"
+  },
+  "fields": {
+    "title": "Title",
+    "author": "Author"
+  },
+  "errors": {
+    "required": "This field is required",
+  "minLength": "Must be at least {{count}} characters",
+  "maxLength": "Cannot exceed {{count}} characters",
+  "invalidEmail": "Please enter a valid email address"
+  }
+}
